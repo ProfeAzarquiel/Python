@@ -1,0 +1,32 @@
+.exercise-box {
+  border: 2px solid #379bc9;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 5px;
+}
+
+.important-box {
+  border: 2px solid #e2594d;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 5px;
+}
+
+.exercise-box h3 {
+  margin-top: 0;
+  color: #379bc9;
+  display: flex;
+  align-items: center;
+}
+
+.important-box h3 {
+  margin-top: 0;
+  color: #e2594d;
+  display: flex;
+  align-items: center;
+}
+
+.exercise-box h3 .fas,
+.important-box h3 .fa-solid {
+  margin-right: 10px;
+}

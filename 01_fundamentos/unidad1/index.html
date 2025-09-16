@@ -1,0 +1,1086 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../..">
+      
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.19">
+    
+    
+      
+        <title>U1 - Fundamentos de Python - Programación en Python</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#unidad-1-fundamentos-de-python" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Programación en Python" class="md-header__button md-logo" aria-label="Programación en Python" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Programación en Python
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              U1 - Fundamentos de Python
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="indigo"  aria-label="Switch to automatic mode"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to automatic mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Programación en Python" class="md-nav__button md-logo" aria-label="Programación en Python" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Programación en Python
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    U1 - Fundamentos de Python
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    U1 - Fundamentos de Python
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#que-es-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      ¿QUE ES PYTHON?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="¿QUE ES PYTHON?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#caracteristicas-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      Características principales
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#porque-aprender-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      ¿PORQUE APRENDER PYTHON?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instalacion-de-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      INSTALACIÓN DE PYTHON
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instalacion-y-configuracion-del-entorno-de-desarrollo" class="md-nav__link">
+    <span class="md-ellipsis">
+      INSTALACIÓN Y CONFIGURACIÓN DEL ENTORNO DE DESARROLLO
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creacion-de-un-entorno-virtual" class="md-nav__link">
+    <span class="md-ellipsis">
+      CREACIÓN DE UN ENTORNO VIRTUAL
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CREACIÓN DE UN ENTORNO VIRTUAL">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es" class="md-nav__link">
+    <span class="md-ellipsis">
+      ¿Que es?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trabajar-con-entornos-virtuales-en-vscode" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trabajar con entornos virtuales en VsCode
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#estructura-de-un-programa-en-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      ESTRUCTURA DE UN PROGRAMA EN PYTHON
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sintaxis-basica-y-convenciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      SINTÁXIS BÁSICA Y CONVENCIONES
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tipos-de-datos-y-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      TIPOS DE DATOS Y VARIABLES
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#estructuras-de-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      ESTRUCTURAS DE CONTROL
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ESTRUCTURAS DE CONTROL">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#condicionales" class="md-nav__link">
+    <span class="md-ellipsis">
+      Condicionales
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bucles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Bucles
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#control-de-flujo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Control de flujo
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#funciones-y-modulos" class="md-nav__link">
+    <span class="md-ellipsis">
+      FUNCIONES Y MÓDULOS
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="FUNCIONES Y MÓDULOS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#funciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      Funciones
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modulos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Módulos
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#que-es-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      ¿QUE ES PYTHON?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="¿QUE ES PYTHON?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#caracteristicas-principales" class="md-nav__link">
+    <span class="md-ellipsis">
+      Características principales
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#porque-aprender-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      ¿PORQUE APRENDER PYTHON?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instalacion-de-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      INSTALACIÓN DE PYTHON
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instalacion-y-configuracion-del-entorno-de-desarrollo" class="md-nav__link">
+    <span class="md-ellipsis">
+      INSTALACIÓN Y CONFIGURACIÓN DEL ENTORNO DE DESARROLLO
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creacion-de-un-entorno-virtual" class="md-nav__link">
+    <span class="md-ellipsis">
+      CREACIÓN DE UN ENTORNO VIRTUAL
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CREACIÓN DE UN ENTORNO VIRTUAL">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#que-es" class="md-nav__link">
+    <span class="md-ellipsis">
+      ¿Que es?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trabajar-con-entornos-virtuales-en-vscode" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trabajar con entornos virtuales en VsCode
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#estructura-de-un-programa-en-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      ESTRUCTURA DE UN PROGRAMA EN PYTHON
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sintaxis-basica-y-convenciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      SINTÁXIS BÁSICA Y CONVENCIONES
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tipos-de-datos-y-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      TIPOS DE DATOS Y VARIABLES
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#estructuras-de-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      ESTRUCTURAS DE CONTROL
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ESTRUCTURAS DE CONTROL">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#condicionales" class="md-nav__link">
+    <span class="md-ellipsis">
+      Condicionales
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bucles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Bucles
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#control-de-flujo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Control de flujo
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#funciones-y-modulos" class="md-nav__link">
+    <span class="md-ellipsis">
+      FUNCIONES Y MÓDULOS
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="FUNCIONES Y MÓDULOS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#funciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      Funciones
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modulos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Módulos
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="unidad-1-fundamentos-de-python">UNIDAD 1: FUNDAMENTOS DE PYTHON <img alt="🐍" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/1f40d.png" title=":snake:" /></h1>
+<h2 id="que-es-python">¿QUE ES PYTHON?</h2>
+<ul>
+<li>Python es un lenguaje de programación creado por Guido Van Rossum y lanzado en 1991. Aunque su logotipo son dos cabezas de pitón, su nombre no viene del nombre del animal, si no del grupo cómico ingles "Monty Python".</li>
+</ul>
+<h3 id="caracteristicas-principales">Características principales</h3>
+<ul>
+<li>
+<p>Se trata de un lenguaje de alto nivel, con tipado dinamico y fuerte. Además, es un lenguaje interpretado y orientado a objetos.</p>
+<h4 id="alto-nivel"><img alt="🎩" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/1f3a9.png" title=":tophat:" /> Alto Nivel</h4>
+<p>Se dice que un lenguaje es de alto nivel cuando su sintaxis se asemeja más al lenguaje humano, que al lenguaje máquina. En este caso, podriamos decir que Python es de muy alto nivel, ya que tiene una gramática sencilla y facilmente legible. Se llega a decir (bromeando) que cualquiera que sepa inglés, puede entender código fuente en Python.</p>
+<h4 id="fuertemente-tipado"><img alt="💪" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/1f4aa.png" title=":muscle:" /> Fuertemente Tipado</h4>
+<p>Quiere decir en este lenguaje hace una distinción estricta entre los diferentes tipos de datos, es decir, no va a permitir que una variable de un tipo específico (por ejemplo numérico) se utilice directamente como si fuera de otro tipo (como un texto) sin una conversión explícita. </p>
+<h4 id="tipado-dinamico"><img alt="💱" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/1f4b1.png" title=":currency_exchange:" /> Tipado Dinámico</h4>
+<p>Se refiere que el tipo de dato de una variable se asigna y verifica en tiempo de ejecución, no en la compilación. Esto quiere decir que una variable puede cambiar su tipo de dato durante la ejecución del programa y no necesitas declarar explícitamente el tipo de dato al crear la variable.</p>
+<h4 id="interpretado"><img alt="📲" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/1f4f2.png" title=":calling:" /> Interpretado</h4>
+<p>Quiere decir que es traducido y ejecutado línea por línea en tiempo real, sin necesidad de un paso de compilación previo. Un programa llamado intérprete lee y ejecuta directamente el código fuente. Esto aporta facilidad para desarrollar y depurar, y para su portabilidad entre diferentes sistemas operativos.</p>
+<h4 id="orientado-a-objetos"><img alt="🚙" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/1f699.png" title=":blue_car:" /> Orientado a objetos</h4>
+<p>Es un paradigma de programación donde, mediante código fuente, se trata de representar entidades u objetos del mundo real. Para ello se crean clases (objetos), que definen una serie de características (atributos) y comportamientos (métodos) propios de dicho objeto. Estas clases son usadas luego a modo de plantillas, permitiendo la reutilización de código, mejor organización y modularidad, encapsulación de datos y un facil mantenimiento y modificación de los programas.</p>
+</li>
+</ul>
+<h2 id="porque-aprender-python">¿PORQUE APRENDER PYTHON?</h2>
+<p><img alt="Aplicaciones python" src="../img/aplicaciones_python.jpg" />
+<img alt="Ranking lenguajes" src="../img/listado_lenguajes.jpg" /></p>
+<h2 id="instalacion-de-python">INSTALACIÓN DE PYTHON</h2>
+<ul>
+<li>Descargar desde: <a href="https://www.python.org/downloads">https://www.python.org/downloads</a></li>
+<li>Asegúrate de marcar la opción <strong>"Add Python to PATH"</strong> en Windows.</li>
+<li>Podemos verificar la instalación así como la versión instalada con el siguiente comando:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>python<span class="w"> </span>--version
+</span></code></pre></div></li>
+</ul>
+<h2 id="instalacion-y-configuracion-del-entorno-de-desarrollo">INSTALACIÓN Y CONFIGURACIÓN DEL ENTORNO DE DESARROLLO</h2>
+<ul>
+<li>Existen multitud de IDE que podemos usar para programar en Python, en nuestro caso usaremos <strong>VsCode</strong></li>
+<li>Descargar desde: <a href="https://code.visualstudio.com/download">https://code.visualstudio.com/download</a></li>
+<li>Como antes, marcamos la opción <strong>"Add to PATH"</strong>.</li>
+<li>Una vez instalado, vamos a la pestaña <strong>Extensiones</strong> y debemos buscar e instalar <strong>Python</strong> (de Microsoft). Con ella obtendremos una serie de extensiones que nos ofrecen diferentes funcionalidades a la hora de programar en Python.
+<img alt="Extension Python" src="../img/plugin_python.jpg" /></li>
+</ul>
+<h2 id="creacion-de-un-entorno-virtual">CREACIÓN DE UN ENTORNO VIRTUAL</h2>
+<h3 id="que-es">¿Que es?</h3>
+<ul>
+<li>Es un directorio aislado que contiene una instalación de Python y sus propias librerías y paquetes. Su principal objetivo es aislar las dependencias entre diferentes proyectos para evitar conflictos entre diferentes versiones de paquetes y asegurar que cada proyecto tenga unicamente las bibliotecas que necesita.</li>
+</ul>
+<h3 id="trabajar-con-entornos-virtuales-en-vscode">Trabajar con entornos virtuales en VsCode</h3>
+<h4 id="pasos-previos"><img alt="1️⃣" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/0031-20e3.png" title=":one:" /> Pasos Previos</h4>
+<ul>
+<li>En primer lugar crearemos el directorio físico donde se alojaran los archivos de nuestro proyecto.</li>
+<li>Luego abrimos ese directorio en el Explorador de VsCode:
+<img alt="Explorador VsCode" src="../img/explorador.jpg" /></li>
+</ul>
+<h4 id="creacion"><img alt="2️⃣" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/0032-20e3.png" title=":two:" /> Creación</h4>
+<ul>
+<li>Desde la pestaña <strong>Terminal</strong> abrimos un nuevo terminal y ejecutamos el siguiente comando, que creará nuestro entorno virtual:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>python<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>envMiEntorno
+</span></code></pre></div></li>
+</ul>
+<h4 id="activacion"><img alt="3️⃣" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/0033-20e3.png" title=":three:" />  Activación</h4>
+<ul>
+<li>Una vez hemos creado el entorno, debemos activarlo. Para ello escribiremos lo siguiente:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>envMiEntorno<span class="se">\S</span>cripts<span class="se">\a</span>ctivate
+</span></code></pre></div><ul>
+<li><img alt="ℹ️" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/2139.png" title=":information_source:" /> Es posible que recibamos un error al ejecutar el comando anterior, ya que Windows por defecto tiene deshabilitada la ejecución de scripts. En ese caso, abriremos PowerShell como Administrador y ejecutamos los siguientes comandos:
+    <div class="language-powershell highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">Get-ExecutionPolicy</span> <span class="n">-List</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nb">Set-ExecutionPolicy</span> <span class="n">RemoteSigned</span> <span class="n">-Scope</span> <span class="n">CurrentUser</span>
+</span></code></pre></div></li>
+</ul>
+</li>
+</ul>
+<h4 id="instalacion-de-librerias-externas"><img alt="4️⃣" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/0034-20e3.png" title=":four:" /> Instalación de librerías externas</h4>
+<ul>
+<li>Mediante el comando <strong>pip</strong> accedemos al gestor de paquetes estándar de Python, que nos permite instalar y administrar software de terceros fácilmente, para que podamos usarlo en nuestro proyecto. Para ello hace uso del repositorio <a href="https://pypi.org/">Python Package Index (PyPI)</a>. Por ejemplo:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>pip<span class="w"> </span>install<span class="w"> </span>mkdocs
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>pip<span class="w"> </span>install<span class="w"> </span>mkdocs-material
+</span></code></pre></div>
+<img alt="PyPi" src="../img/pypi.jpg" /></li>
+</ul>
+<h4 id="listar-dependencias"><img alt="5️⃣" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/0035-20e3.png" title=":five:" /> Listar dependencias</h4>
+<ul>
+<li>Una <strong>dependencia</strong> es cualquier paquete software o librería externa que tu proyecto requiere para funcionar, pero que no está incluido en la instalación básica de Python.</li>
+<li>Por lo tanto, cada vez que instalamos un nuevo paquete, estamos añadiendo dependencias a nuestro proyecto.</li>
+<li>Con el siguiente comando podemos ver cada una de las dependencias instaladas en nuestro entorno virtual, con sus correspondientes versiones:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>pip<span class="w"> </span>freeze
+</span></code></pre></div></li>
+</ul>
+<h4 id="exportar-dependencias"><img alt="6️⃣" class="emojione" src="https://cdnjs.cloudflare.com/ajax/libs/emojione/2.2.7/assets/png/0036-20e3.png" title=":six:" /> Exportar dependencias</h4>
+<ul>
+<li>Por buenas prácticas de programación, los entornos virtuales nunca se suben a los repositorios de <em>"git"</em> o de cualquier otro manejador de versiones.</li>
+<li>Por ello, siempre es muy recomendable crear un archivo llamado <strong>requirements.txt</strong>, en el cual almacenaremos el listado de todas las dependencias que necesita nuestro proyecto:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>pip<span class="w"> </span>freeze<span class="w"> </span>&gt;<span class="w"> </span>requirements.txt
+</span></code></pre></div></li>
+<li>Este archivo SI se sube al repositorio. De modo que, podremos generar nuevamente nuestro entorno en cualquier dispositivo o sistema operativo que deseemos, mediante el siguiente comando:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
+</span></code></pre></div></li>
+</ul>
+<h2 id="estructura-de-un-programa-en-python">ESTRUCTURA DE UN PROGRAMA EN PYTHON</h2>
+<ul>
+<li>Un programa Python se divide en un número de líneas lógicas que se ejecutan de forma seuencial.</li>
+<li>El final de una línea lógica está representado por el caracter especial NEWLINE (salto de línea).</li>
+<li>Unión de líneas explícita: dos o más líneas físicas pueden unirse en una única línea lógica utilizando el caracter de barra invertida <strong>()</strong>. Una línea que termina en barra invertida no puede llevar un comentario.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="k">if</span> <span class="mi">1900</span> <span class="o">&lt;</span> <span class="n">year</span> <span class="o">&lt;</span> <span class="mi">2100</span> <span class="ow">and</span> <span class="mi">1</span> <span class="o">&lt;=</span> <span class="n">month</span> <span class="o">&lt;=</span> <span class="mi">12</span> \
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>   <span class="ow">and</span> <span class="mi">1</span> <span class="o">&lt;=</span> <span class="n">day</span> <span class="o">&lt;=</span> <span class="mi">31</span> <span class="ow">and</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">hour</span> <span class="o">&lt;</span> <span class="mi">24</span> \
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>   <span class="ow">and</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">minute</span> <span class="o">&lt;</span> <span class="mi">60</span> <span class="ow">and</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">second</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>   <span class="c1"># Parece una fecha válida</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>        <span class="k">return</span> <span class="mi">1</span> 
+</span></code></pre></div></li>
+<li>Unión de líneas implicita: las expresiones entre paréntesis, entre corchetes o entre rizos pueden dividirse en más de una línea física sin usar barras invertidas. Las líneas continuas implícitas pueden llevar comentarios.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="n">month_names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Januari&#39;</span><span class="p">,</span> <span class="s1">&#39;Februari&#39;</span><span class="p">,</span> <span class="s1">&#39;Maart&#39;</span><span class="p">,</span>      <span class="c1"># Son los</span>
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>               <span class="s1">&#39;April&#39;</span><span class="p">,</span>   <span class="s1">&#39;Mei&#39;</span><span class="p">,</span>      <span class="s1">&#39;Juni&#39;</span><span class="p">,</span>       <span class="c1"># nombres holandeses</span>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>               <span class="s1">&#39;Juli&#39;</span><span class="p">,</span>    <span class="s1">&#39;Augustus&#39;</span><span class="p">,</span> <span class="s1">&#39;September&#39;</span><span class="p">,</span>  <span class="c1"># para los meses</span>
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>               <span class="s1">&#39;Oktober&#39;</span><span class="p">,</span> <span class="s1">&#39;November&#39;</span><span class="p">,</span> <span class="s1">&#39;December&#39;</span><span class="p">]</span>   <span class="c1"># del año </span>
+</span></code></pre></div></li>
+<li>Sangría o Indentación: a diferencia de otros lenguajes, en Python los espacios en blanco o tabulaciones al principio de cada línea de código, son un requisito de sintaxis que afecta directamente al funcionamiento del programa. Ya que se utilizan para agrupar instrucciones y definir bloques de código, indicando qué líneas pertenecen, por ejemplo, a una función, un bucle o una condición. </li>
+<li>En resumen, un programa de Python se construye a partir de uno o varios bloques de código. Llamando bloque a cada parte del código del programa que se ejecuta como una unidad. Como pueden ser por ejemplo, un módulo, el cuerpo de una función o la definición de una clase.</li>
+</ul>
+<h2 id="sintaxis-basica-y-convenciones">SINTÁXIS BÁSICA Y CONVENCIONES</h2>
+<ul>
+<li>Convenciones del lenguaje:<ul>
+<li>Se recomienda usar 4 espacios para cada nivel de indentación.</li>
+<li>Uso de <strong>snake_case</strong> para variables, funciones y métodos.
+ ```python
+nombre_usuario = "Juan" 
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>- Uso de **PascalCase** para clases.
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>```python
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>class MiClase 
+</span></code></pre></div></li>
+<li>Uso de <strong>UPPERCASE</strong> para variables cuyo valor será el mismo durante toda la ejecución.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="n">PI</span> <span class="o">=</span> <span class="mf">3.14159</span>
+</span></code></pre></div></li>
+</ul>
+</li>
+<li>Uso de comentarios y documentación en el código:<ul>
+<li>Comentarios de una línea: almohadilla (<strong>#</strong>)
+<div class="language-python highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="c1"># Esto es un comentario de una línea</span>
+</span></code></pre></div></li>
+<li>Comentarios multilínea: comillas triples simples (<strong>'''</strong>) o dobles (<strong>"""</strong>). Generalmente usadas para docstrings.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="sd">&quot;&quot;&quot; Esto es un comentario</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="sd">de varias líneas (también usado para documentación)</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="sd">&quot;&quot;&quot;</span>
+</span></code></pre></div></li>
+<li>Docstring: cadena de documentación que describe la funcionalidad de un módulo, clase, método o función; y que es accesibles a través del atributo <strong><strong>doc</strong></strong> del objeto.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">sumar</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="sd">&#39;&#39;&#39;Devuelve la suma de los dos números</span>
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="sd">que recibe como argumentos&#39;&#39;&#39;</span>
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="k">return</span> <span class="n">a</span> <span class="o">+</span> <span class="n">b</span>
+</span></code></pre></div></li>
+</ul>
+</li>
+</ul>
+<h2 id="tipos-de-datos-y-variables">TIPOS DE DATOS Y VARIABLES</h2>
+<ul>
+<li>Tipos de datos: vamos a diferenciar 4 tipos básicos de datos en Python.<ul>
+<li>Números: int (entero), float (decimal), complex (complejos)</li>
+<li>Texto: str (cadenas de texto)</li>
+<li>Booleanos: bool (verdadero o falso)</li>
+<li>Ausencia de valor: None (se utiliza cuando queremos crear una variable sin un valor o tipo de dato específico por el momento.)
+    <div class="language-python highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="n">edad</span> <span class="o">=</span> <span class="mi">25</span> <span class="c1"># Número entero</span>
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="n">precio</span> <span class="o">=</span> <span class="mf">19.99</span> <span class="c1"># Número decimal</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="n">nombre</span> <span class="o">=</span> <span class="s2">&quot;Python&quot;</span> <span class="c1"># Cadena de texto</span>
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="n">activo</span> <span class="o">=</span> <span class="kc">True</span> <span class="c1"># Booleana</span>
+</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="n">ventas</span> <span class="o">=</span> <span class="kc">None</span> <span class="c1"># Ausencia de valor</span>
+</span></code></pre></div></li>
+</ul>
+</li>
+<li>Colecciones<ul>
+<li>Listas: listado de valores mutable, que pueden ser del mismo o de diferentes tipos. Se definen entre corchetes.
+    <div class="language-python highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="n">lista1</span> <span class="o">=</span> <span class="p">[</span><span class="mi">5</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">25</span><span class="p">]</span>
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="n">lista2</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;Hello&quot;</span><span class="p">,</span> <span class="s2">&quot;Bye&quot;</span><span class="p">,</span> <span class="s2">&quot;See you&quot;</span><span class="p">]</span>
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a><span class="n">lista3</span> <span class="o">=</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="s2">&quot;Juan&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="mf">35.6</span><span class="p">]</span>
+</span></code></pre></div></li>
+<li>Tuplas: son como listas pero inmutables, es decir, sus valores no pueden modificarse. Se definen entre paréntesis.
+    <div class="language-python highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="n">tupla1</span> <span class="o">=</span> <span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">)</span>
+</span></code></pre></div></li>
+<li>Diccionarios: conjunto no ordenado y mutable de pares (<strong>clave:valor</strong>), siendo las claves únicas dentro de un mismo diccionario. Se definen entre llaves.
+    <div class="language-python highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="n">diccionario1</span> <span class="o">=</span> <span class="p">{</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>    <span class="s2">&quot;nombre&quot;</span><span class="p">:</span><span class="s2">&quot;Paquito&quot;</span><span class="p">,</span>
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>    <span class="s2">&quot;apellido&quot;</span><span class="p">:</span><span class="s2">&quot;Chocolatero&quot;</span><span class="p">,</span>
+</span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a>    <span class="s2">&quot;usuario&quot;</span><span class="p">:</span><span class="s2">&quot;chocopaquito&quot;</span><span class="p">,</span>
+</span><span id="__span-18-5"><a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a>    <span class="s2">&quot;contraseña&quot;</span><span class="p">:</span><span class="s2">&quot;1234&quot;</span>
+</span><span id="__span-18-6"><a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a>    <span class="p">}</span>
+</span></code></pre></div></li>
+<li>Conjuntos: colección no ordenada y mutable de elementos únicos. Suelen usarse para verificación de pertenencia y eliminación de entradas duplicadas. Se definen entre llaves.
+    <div class="language-python highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="n">conjunto1</span> <span class="o">=</span> <span class="p">{</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">}</span>
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="n">conjunto2</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;hola&quot;</span><span class="p">,</span> <span class="s2">&quot;adios&quot;</span><span class="p">}</span>
+</span></code></pre></div></li>
+</ul>
+</li>
+<li>Conversión de tipos<ul>
+<li>La conversión de tipos o <strong>casting</strong>, se realiza de forma explícita utilizando las funciones constructoras int(), float(), str() para transformar valores de un tipo a otro. Por ejemplo:
+    <div class="language-python highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="nb">int</span><span class="p">(</span><span class="s2">&quot;10&quot;</span><span class="p">)</span>       <span class="c1"># 10 (toma una cadena y devuelve un número entero)</span>
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="nb">str</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span>         <span class="c1"># &quot;20&quot; (toma un número entero y devuelve una cadena)</span>
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a><span class="nb">float</span><span class="p">(</span><span class="s2">&quot;3.14&quot;</span><span class="p">)</span>   <span class="c1"># 3.14 (toma una cadena y devuelve un número decimal)</span>
+</span></code></pre></div></li>
+</ul>
+</li>
+</ul>
+<h2 id="estructuras-de-control">ESTRUCTURAS DE CONTROL</h2>
+<h3 id="condicionales">Condicionales</h3>
+<ul>
+<li>if, elif y else: if es la sentencia condicional por excelencia, que puede ir seguido de cero o varios bloques elif, y de un bloque else de manera opcional. 
+<div class="language-python highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="k">if</span> <span class="n">edad</span> <span class="o">&gt;</span> <span class="mi">18</span><span class="p">:</span>
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Eres mayor de edad&quot;</span><span class="p">)</span>
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a><span class="k">elif</span> <span class="n">edad</span> <span class="o">==</span> <span class="mi">18</span><span class="p">:</span>
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Tienes justo 18&quot;</span><span class="p">)</span>
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a><span class="k">else</span><span class="p">:</span>
+</span><span id="__span-21-6"><a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Eres menor de edad&quot;</span><span class="p">)</span>
+</span></code></pre></div></li>
+<li>match: recibe una expresión y compara su valor con patrones sucesivos dados en uno o más bloques <em>"case"</em>. Sólo se ejecuta el primer caso que coincide, si no coincide ninguno, ninguna rama es ejecutada. Si queremos que la coincidencia nunca falle, podemos usar el guión bajo como comodín.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="k">match</span> <span class="n">estado_web</span><span class="p">:</span>
+</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>        <span class="k">case</span> <span class="mi">400</span><span class="p">:</span>
+</span><span id="__span-22-3"><a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a>            <span class="k">return</span> <span class="s2">&quot;Bad request&quot;</span>
+</span><span id="__span-22-4"><a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a>        <span class="k">case</span> <span class="mi">401</span> <span class="o">|</span> <span class="mi">403</span><span class="p">:</span>
+</span><span id="__span-22-5"><a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a>            <span class="k">return</span> <span class="s2">&quot;Not allowed&quot;</span>
+</span><span id="__span-22-6"><a id="__codelineno-22-6" name="__codelineno-22-6" href="#__codelineno-22-6"></a>        <span class="k">case</span> <span class="mi">404</span><span class="p">:</span>
+</span><span id="__span-22-7"><a id="__codelineno-22-7" name="__codelineno-22-7" href="#__codelineno-22-7"></a>            <span class="k">return</span> <span class="s2">&quot;Not found&quot;</span>
+</span><span id="__span-22-8"><a id="__codelineno-22-8" name="__codelineno-22-8" href="#__codelineno-22-8"></a>        <span class="k">case</span><span class="w"> </span><span class="k">_</span><span class="p">:</span>
+</span><span id="__span-22-9"><a id="__codelineno-22-9" name="__codelineno-22-9" href="#__codelineno-22-9"></a>            <span class="k">return</span> <span class="s2">&quot;Something&#39;s wrong with the internet&quot;</span>
+</span></code></pre></div></li>
+</ul>
+<h3 id="bucles">Bucles</h3>
+<ul>
+<li>
+<p>for: en Python itera sobre los elementos de una secuencia (lista, tupla, cadena de texto...) o cualquier otro objeto iterable; en el orden que aparecen en dicha secuencia.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="n">words</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;gato&#39;</span><span class="p">,</span> <span class="s1">&#39;ventana&#39;</span><span class="p">,</span> <span class="s1">&#39;perro&#39;</span><span class="p">]</span>
+</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a><span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="n">words</span><span class="p">:</span>
+</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">w</span><span class="p">)</span>
+</span></code></pre></div></p>
+</li>
+<li>
+<p>Por ello, cuando  necesitamos iterar sobre una secuencia de números en Python, es apropiado utilizar la función integrada <strong>range()</strong>, la cual genera progresiones aritméticas:
+<div class="language-python highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
+</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+</span></code></pre></div></p>
+</li>
+<li>while: se usa para la ejecución repetida de un bloque de código, siempre que una expresión sea verdadera.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="n">contador</span> <span class="o">=</span> <span class="mi">0</span>
+</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a><span class="k">while</span> <span class="n">contador</span> <span class="o">&lt;</span> <span class="mi">5</span><span class="p">:</span>
+</span><span id="__span-25-3"><a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">contador</span><span class="p">)</span>
+</span><span id="__span-25-4"><a id="__codelineno-25-4" name="__codelineno-25-4" href="#__codelineno-25-4"></a>    <span class="n">contador</span> <span class="o">+=</span> <span class="mi">1</span>
+</span></code></pre></div></li>
+</ul>
+<h3 id="control-de-flujo">Control de flujo</h3>
+<ul>
+<li>break: termina el bucle adjunto más cercano, omitiendo la cláusula else opcional si el bucle tiene una</li>
+<li>continue: continúa con la siguiente iteración del bucle envolvente más cercano.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a>    <span class="k">if</span> <span class="n">i</span> <span class="o">==</span> <span class="mi">5</span><span class="p">:</span>
+</span><span id="__span-26-3"><a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a>        <span class="k">break</span>  <span class="c1"># sale del bucle</span>
+</span><span id="__span-26-4"><a id="__codelineno-26-4" name="__codelineno-26-4" href="#__codelineno-26-4"></a>    <span class="k">if</span> <span class="n">i</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+</span><span id="__span-26-5"><a id="__codelineno-26-5" name="__codelineno-26-5" href="#__codelineno-26-5"></a>        <span class="k">continue</span>  <span class="c1"># salta al siguiente ciclo</span>
+</span><span id="__span-26-6"><a id="__codelineno-26-6" name="__codelineno-26-6" href="#__codelineno-26-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+</span></code></pre></div></li>
+<li>pass: no hace nada. Es útil cuando por la sintáxis de Python se requiere una declaración, pero nuestro programa no requiere ejecutar ningún código.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">MiClaseVacia</span><span class="p">:</span>
+</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>    <span class="k">pass</span>  <span class="c1">#no hace nada, se usa como marcador de posición</span>
+</span></code></pre></div></li>
+</ul>
+<hr />
+<h2 id="funciones-y-modulos">FUNCIONES Y MÓDULOS</h2>
+<h3 id="funciones">Funciones</h3>
+<ul>
+<li>Definición de funciones: Una definición de función, define una secuencia ejecutable determinada por el usuario. La definición de la función <strong>no ejecuta</strong> el cuerpo de la función, este solo se ejecuta cuando se llama a la función.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">saludar</span><span class="p">(</span><span class="n">nombre</span><span class="p">):</span>
+</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a>    <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Hola, </span><span class="si">{</span><span class="n">nombre</span><span class="si">}</span><span class="s2">&quot;</span>
+</span></code></pre></div></li>
+<li>
+<p>Llamadas a funciones: para llamar a una función en Python, se usa el nombre de la función seguido de paréntesis, que puede contener valores (argumentos) separados por comas. Al hacer una llamada, la ejecución del programa salta al cuerpo de la función, para luego regresar al punto donde fue llamada. 
+<div class="language-python highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="nb">print</span><span class="p">(</span><span class="n">saludar</span><span class="p">(</span><span class="s2">&quot;Lucía&quot;</span><span class="p">))</span>
+</span></code></pre></div></p>
+</li>
+<li>
+<p>Retorno de valores: la cláusula retunr, se usa para finalizar la ejecución de una función y enviar un valor de vuelta a la parte del programa que la llamó, permitiendo que ese resultado sea almacenado en una variable o utilizado inmediatamente.
+<div class="language-python highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">sumar</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+</span><span id="__span-30-2"><a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>  <span class="n">suma</span> <span class="o">=</span> <span class="n">a</span> <span class="o">+</span> <span class="n">b</span>
+</span><span id="__span-30-3"><a id="__codelineno-30-3" name="__codelineno-30-3" href="#__codelineno-30-3"></a>  <span class="k">return</span> <span class="n">suma</span>   <span class="c1"># Devuelve la suma de a y b</span>
+</span><span id="__span-30-4"><a id="__codelineno-30-4" name="__codelineno-30-4" href="#__codelineno-30-4"></a>
+</span><span id="__span-30-5"><a id="__codelineno-30-5" name="__codelineno-30-5" href="#__codelineno-30-5"></a><span class="n">total</span> <span class="o">=</span> <span class="n">sumar</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>  <span class="c1"># total ahora será 8</span>
+</span></code></pre></div></p>
+</li>
+</ul>
+<h3 id="modulos">Módulos</h3>
+<ul>
+<li>
+<p>Importar un módulo estándar: un módulo es un archivo .py que contiene código reutilizable (funciones, clases, variables) que puedes usar en otros programas. Python incluye una extensa biblioteca estándar con módulos ya hechos, pero tambíen cualquier usuario puede crear módulos propios.  </p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>     <span class="c1">#importamos el módulo math completo</span>
+</span><span id="__span-31-2"><a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
+</span></code></pre></div>
+</li>
+<li>
+<p>Importar una función específica de un módulo: en caso de no querer importar módulos completos en nuestro programa, podemos usar la cláusula from, para indicar que solo queremos importar algunas funciones concretas de dicho módulo:
+    <div class="language-python highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">sqrt</span> <span class="c1">#solo importa la función sqrt</span>
+</span><span id="__span-32-2"><a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">25</span><span class="p">))</span>
+</span></code></pre></div></p>
+</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.92b07e13.min.js"></script>
+      
+    
+  </body>
+</html>
